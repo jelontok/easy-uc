@@ -1,0 +1,127 @@
+# Translation file for Easy UC
+# This is a POT template file for translators
+# Text Domain: easy-uc
+
+msgid ""
+msgstr ""
+"Project-Id-Version: Easy UC 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-01-01 12:00+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Easy UC"
+msgstr ""
+
+msgid "Under Construction"
+msgstr ""
+
+msgid "Easy UC Settings"
+msgstr ""
+
+msgid "Status"
+msgstr ""
+
+msgid "Enable Under Construction Mode"
+msgstr ""
+
+msgid "Page Creation Mode"
+msgstr ""
+
+msgid "WordPress Blocks"
+msgstr ""
+
+msgid "Create your under construction page using the familiar WordPress block editor. Perfect for quick setup with theme consistency."
+msgstr ""
+
+msgid "Custom HTML"
+msgstr ""
+
+msgid "Insert complete HTML code for full control over design and functionality. Theme headers/footers will not be loaded."
+msgstr ""
+
+msgid "Page Content (Blocks)"
+msgstr ""
+
+msgid "Use the WordPress editor below to create your under construction page. The content will be displayed within your theme's layout."
+msgstr ""
+
+msgid "Custom HTML Content"
+msgstr ""
+
+msgid "Important:"
+msgstr ""
+
+msgid "When using custom HTML mode, your theme's header and footer will NOT be loaded. You need to provide a complete HTML document including &lt;html&gt;, &lt;head&gt;, and &lt;body&gt; tags."
+msgstr ""
+
+msgid "Enter your complete HTML code here. This should include all necessary HTML structure, CSS, and JavaScript."
+msgstr ""
+
+msgid "Access Control"
+msgstr ""
+
+msgid "Allow administrators to bypass under construction page"
+msgstr ""
+
+msgid "Allow all logged-in users to bypass under construction page"
+msgstr ""
+
+msgid "Allowed IP Addresses"
+msgstr ""
+
+msgid "Enter IP addresses (one per line)"
+msgstr ""
+
+msgid "Save Settings"
+msgstr ""
+
+msgid "Preview Page"
+msgstr ""
+
+msgid "Quick Start Guide"
+msgstr ""
+
+msgid "Choose your preferred creation mode"
+msgstr ""
+
+msgid "Create your under construction content"
+msgstr ""
+
+msgid "Configure access control settings"
+msgstr ""
+
+msgid "Preview your page"
+msgstr ""
+
+msgid "Enable under construction mode"
+msgstr ""
+
+msgid "Tips & Tricks"
+msgstr ""
+
+msgid "Use blocks mode for quick setup with your theme's styling"
+msgstr ""
+
+msgid "Use HTML mode for complete design control"
+msgstr ""
+
+msgid "Test your page with different devices"
+msgstr ""
+
+msgid "Add your IP to the allowed list for testing"
+msgstr ""
+
+msgid "Preview Under Construction Page"
+msgstr ""
+
+msgid "Unauthorized"
+msgstr ""
+
+msgid "Settings saved successfully!"
+msgstr ""
